@@ -2,7 +2,7 @@
 
 Click [here](https://medium.com/@michaelceber/how-to-support-multiple-databases-in-entity-framework-core-1ccd24896829) for the Medium Post.
  
-Sample code for easily switching between different database types whislt allowing for database specific settings such as column types to be configured database specifically.
+Sample code for easily switching between different database types whilst allowing for database specific settings such as column types to be configured database specifically.
 
 In this example I show how to configure the following databases ...
 
@@ -132,4 +132,4 @@ Define a subclass for Postgres SQL
 
 And that is it!
 
-Why do this?  Well my main use case is that I have an application which might be using SQL Server in development, however, I know at a later stage or perhaps a different customer will want to use another database.   I want to keep duplication to a minimum and allow for seamless swapping of the database.  So I consolidtate all such differens to the the 'OnModelCreating' method of each database subclass keeping the code simple and maintainable.
+Why do this?  Well my main use case is that I have an application which might be using SQL Server in development, however, I know at a later stage or perhaps a different customer will want to use another database.   I want to keep duplication to a minimum and allow for seamless swapping of the database.  So I consolidate all such differences to the 'OnModelCreating' method of each database subclass keeping the code simple and maintainable.

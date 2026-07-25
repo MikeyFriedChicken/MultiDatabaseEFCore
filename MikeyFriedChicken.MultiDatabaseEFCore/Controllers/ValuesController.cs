@@ -21,7 +21,9 @@ namespace MikeyFriedChicken.MultiDatabaseEFCore.Controllers
         [HttpGet]
         public ActionResult<IEnumerable<string>> Get()
         {
-            var firstPerson = _peopleDbContext.People.First();
+            var firstPerson = _peopleDbContext.People.FirstOrDefault();
+            if (firstPerson == null)
+                return new string[] { };
             return new string[] { firstPerson.FirstName, firstPerson.LastName, firstPerson.MetaInfo };
         }
 
